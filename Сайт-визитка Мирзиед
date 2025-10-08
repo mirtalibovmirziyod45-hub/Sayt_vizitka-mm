@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сайт-визитка Мирзиеда</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        /* 🌈 Красивый переливающийся фон */
+        background: linear-gradient(120deg, #f6d365, #fda085, #a1c4fd, #c2e9fb);
+        background-size: 400% 400%;
+        animation: gradientBG 15s ease infinite;
+        color: #333;
+    }
+
+    @keyframes gradientBG {
+        0% {background-position: 0% 50%;}
+        50% {background-position: 100% 50%;}
+        100% {background-position: 0% 50%;}
+    }
+
+    h1 {
+        text-align: center;
+        margin-top: 25px;
+        font-size: 2.5em;
+        color: #fff;
+        text-shadow: 3px 3px 10px #000;
+    }
+
+    h2 {
+        text-align: center;
+        color: #fff;
+        font-size: 1.3em;
+        margin-bottom: 30px;
+        text-shadow: 1px 1px 5px #000;
+    }
+
+    .about-me {
+        margin: 20px auto;
+        width: 90%;
+        max-width: 900px;
+    }
+
+    .about-me p {
+        font-size: 1.1em;
+        margin: 10px 0;
+        padding: 10px;
+        border-radius: 10px;
+        color: white;
+    }
+
+    /* Галерея картинок */
+    .images {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin: 30px 0;
+    }
+
+    .images img {
+        width: 200px;
+        height: 130px;
+        object-fit: cover;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+        transition: transform 0.3s;
+    }
+
+    .images img:hover {
+        transform: scale(1.1);
+    }
+</style>
+</head>
+<body>
+
+<h1>Привет! Это мой сайт-визитка</h1>
+<h2>Тут многое обо мне 👇</h2>
+
+<div class="about-me">
+    <p style="background-color:#FF6F61;">Меня зовут Мирзиед и скоро мне исполнится 14 лет.</p>
+    <p style="background-color:#6B5B95;">Я родился 12 января 2012 года.</p>
+    <p style="background-color:#88B04B;">Сейчас я в 8 "в" классе 103 школы.</p>
+    <p style="background-color:#F7CAC9;">Я был в некоторых странах Ближнего Востока и Центральной Азии — Казахстан🇰🇿, Кыргызстан🇰🇬, ОАЭ🇦🇪, Саудовская Аравия🇸🇦.</p>
+    <p style="background-color:#92A8D1;">Я очень хорошо знаю страны мира и могу перечислить минимум 100 стран🗾.</p>
+    <p style="background-color:#955251;">Довольно хорошо знаю города многих стран.</p>
+    <p style="background-color:#B565A7;">Из истории мне очень нравится история Корейской🇰🇷, Римской🔱 и Японской⛩️🇯🇵 империй.</p>
+    <p style="background-color:#009B77;">В будущем хочу работать в сфере авиации🛩️.</p>
+    <p style="background-color:#DD4124;">В будущем мне хотелось бы посетить Корею🇰🇷, Японию🇯🇵, Италию🇮🇹, Россию🇷🇺, Таиланд🇹🇭, Китай🇨🇳, Новую Зеландию🇳🇿 и Швейцарию🇨🇭.</p>
+    <p style="background-color:#45B8AC;">Я люблю прогулки и свежий воздух.</p>
+    <p style="background-color:#EFC050;">Очень интересуюсь космосом и вселенной.</p>
+    <p style="background-color:#5B5EA6;">Я рисую довольно реалистичные чертежи аэропортов.</p>
+    <p style="background-color:#9B2335;">Могу спокойно говорить на узбекском и русском языке, а также читать на арабском.</p>
+    <p style="background-color:#DFCFBE;">Не увлекаюсь музыкой и редко её слушаю.</p>
+    <p style="background-color:#55B4B0;">У нас с дедом есть дом за городом, который мы строили вместе.</p>
+    <p style="background-color:#E15D44;">В будущем мечтаю стать бортпроводником крупных авиакомпаний Ближнего Востока или Европы.</p>
+    <p style="background-color:#7FCDCD;">Я люблю придумывать свои проекты и воплощать их в жизнь.</p>
+    <p style="background-color:#BC243C;">Я родился с одним глазом — вижу только одним, поэтому не смогу стать пилотом🥲.</p>
+    <p style="background-color:#C3447A;">Мне почему-то очень нравится находиться одному.</p>
+    <p style="background-color:#92A9BD;">Я всегда стараюсь быть внимательным к деталям.</p>
+    <p style="background-color:#FFB845;">Люблю решать головоломки.</p>
+    <p style="background-color:#7D5A50;">Я люблю читать научную фантастику и книги о технологиях.</p>
+    <p style="background-color:#A1EAFB;">Люблю собирать денежные коллекции, особенно старые.</p>
+    <p style="background-color:#FF7F50;">Мой дед был в более чем 20 странах, из которых в 3 я был с ним.</p>
+    <p style="background-color:#2E8B57;">Я очень любознателен и интересуюсь каждой деталью.</p>
+</div>
+
+<!-- 🌍 Блок с картинками -->
+<div class="images">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Airplane_in_the_sky.jpg" alt="Самолёт">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_blank_without_borders.svg" alt="Карта мира">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Dubai_International_Airport_Terminal_3.jpg" alt="Аэропорт">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c2/NGC_4414_%28NASA-med%29.jpg" alt="Космос">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Dubai_Marina_Skyline_2020.jpg" alt="Архитектура">
+</div>
+</div>
+
+</body>
+</html>
+
+
+--- 
